@@ -45,14 +45,14 @@ print.eda_report <- function(x, ...){
   cat("-- Column summary --\n")
   print(x$summary)
 
-  cat("\n--Missing vlaues --\n")
+  cat("\n-- Missing values --\n")
   if (nrow(x$missing) == 0) {
     cat("No missing values found.\n")
   } else {
     print(x$missing)
   }
 
-  cat("\n-- Plots --")
+  cat("\n-- Plots --\n")
   cat(length(x$plots), "plots stored. View one with report$plots$<column name>\n")
 
   invisible(x)
