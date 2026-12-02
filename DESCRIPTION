@@ -5,7 +5,7 @@ Authors@R:
     person("Kyria", "Owens", , "cowens13@usf.edu", role = c("aut", "cre"))
 Description: Provides functions that summarize data frames in a consistent, repeatable way, including
              column type, missing values, and basic statistics.
-License: use_mit_license(Kyria Owens)
+License: MIT + file LICENSE
 Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
