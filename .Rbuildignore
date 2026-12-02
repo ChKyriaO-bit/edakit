@@ -1,3 +1,4 @@
 ^LICENSE\.md$
 ^Final_Project_R_Programming\.Rproj$
 ^\.Rproj\.user$
+^Package_builder\.R$
