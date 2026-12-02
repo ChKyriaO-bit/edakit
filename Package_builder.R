@@ -12,7 +12,6 @@ usethis::use_readme_md()
 list.files(all.files = TRUE)
 usethis::create_package(".", check_name = FALSE, open = FALSE)
 
-usethis::use_r("eda_summary")
 
 devtools::load_all()
 devtools::document()
