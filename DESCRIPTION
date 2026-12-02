@@ -3,8 +3,10 @@ Title: Reproducible Exploratory Data Analysis Tools
 Version: 0.0.0.9000
 Authors@R: 
     person("Kyria", "Owens", , "cowens13@usf.edu", role = c("aut", "cre"))
-Description: Provides functions that summarize data frames in a consistent, repeatable way, including
-             column type, missing values, and basic statistics.
+Description: Provides functions that summarize data frames in a consistent,
+    repeatable way, including column types, missing values, and basic
+    statistics. Also draws distribution plots for every column and combines
+    everything into a single report object.
 License: MIT + file LICENSE
 Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
@@ -12,3 +14,5 @@ Roxygen: list(markdown = TRUE)
 Imports: 
     ggplot2,
     rlang
+URL: https://github.com/ChKyriaO-bit/edakit
+BugReports: https://github.com/ChKyriaO-bit/edakit/issues
