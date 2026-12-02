@@ -13,6 +13,7 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Imports: 
     ggplot2,
-    rlang
+    rlang,
+    stats
 URL: https://github.com/ChKyriaO-bit/edakit
 BugReports: https://github.com/ChKyriaO-bit/edakit/issues
